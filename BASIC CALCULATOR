@@ -1,0 +1,7 @@
+BASIC CALCULATOR: 
+INT A = 5;
+INT B = 10
+ADD = A + B;
+SUBTRACT = A - B;
+MULTIPLY = A * B;
+DIVIDE = A / B;
